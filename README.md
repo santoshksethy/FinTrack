@@ -52,7 +52,7 @@ com.fintrack
 ### 1️⃣ Clone Repository
 
 ```
-git clone https://github.com/your-username/fintrack.git
+git clone https://github.com/santoshksethy/FinTrack.git
 cd fintrack
 ```
 
@@ -132,19 +132,19 @@ POST /auth/login
 ### ➤ Add Transaction
 
 ```
-POST /transactions
+POST /records
 ```
 
 ### ➤ Get All Transactions (Pagination)
 
 ```
-GET /transactions?page=0&size=10&sort=date,desc
+GET /records?page=0&size=10&sort=date,desc
 ```
 
 ### ➤ Search Transactions
 
 ```
-GET /transactions/search?type=EXPENSE&keyword=food&startDate=2024-01-01&endDate=2024-12-31
+GET /records/search?type=EXPENSE&keyword=food&startDate=2024-01-01&endDate=2024-12-31
 ```
 
 ---
